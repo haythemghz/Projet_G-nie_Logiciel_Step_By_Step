@@ -13,10 +13,10 @@
 - [x] Write Tutorial: "Spring Boot Essentials"
 
 ## Phase 2: Sprint 2 - Frontend Foundation
-- [ ] Initialize React + Vite Project
-- [ ] Component Architecture & State Management
-- [ ] API Integration (Axios)
-- [ ] Write Tutorial: "React + Spring Integration"
+- [x] Initialize React + Vite Project
+- [x] Component Architecture & State Management
+- [x] API Integration (Axios)
+- [x] Write Tutorial: "React + Spring Integration"
 
 ## Phase 3: Sprint 3 - Database & Persistance
 - [ ] Dockerization of Postgre/MySQL
