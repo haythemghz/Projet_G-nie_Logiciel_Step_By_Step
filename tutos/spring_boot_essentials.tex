@@ -1,0 +1,83 @@
+\documentclass[12pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{hyperref}
+\usepackage{listings}
+\usepackage{xcolor}
+\usepackage{geometry}
+\usepackage{graphicx}
+\usepackage{tcolorbox}
+
+\geometry{a4paper, margin=1in}
+
+\definecolor{codegreen}{rgb}{0,0.6,0}
+\definecolor{codegray}{rgb}{0.5,0.5,0.5}
+\definecolor{codepurple}{rgb}{0.58,0,0.82}
+\definecolor{backcolour}{rgb}{0.95,0.95,0.92}
+
+\lstset{
+    backgroundcolor=\color{backcolour},   
+    commentstyle=\color{codegreen},
+    keywordstyle=\color{magenta},
+    numberstyle=\tiny\color{codegray},
+    stringstyle=\color{codepurple},
+    basicstyle=\ttfamily\small,
+    breakatwhitespace=false,         
+    breaklines=true,                 
+    captionpos=b,                    
+    keepspaces=true,                 
+    numbers=left,                    
+    numbersep=5pt,                  
+    showspaces=false,                
+    showstringspaces=false,
+    showtabs=false,                  
+    tabsize=2,
+    language=Java
+}
+
+\newtcolorbox{scrumbox}[1]{colback=purple!5!white,colframe=purple!75!black,title=Sprint 1 Task: #1}
+
+\title{Step 1: Spring Boot Essentials for Full-Stack Development \\ \large Software Engineering Project}
+\author{Tutor: Haythem Ghazouani}
+\date{}
+
+\begin{document}
+
+\maketitle
+
+\section{Introduction}
+Spring Boot is the industry standard for Java-based microservices. In Sprint 1, we focus on building a robust REST API to manage our "Project" resources.
+
+\section{Core Components}
+\begin{enumerate}
+    \item \textbf{Entity:} Represents a table in the database (\texttt{Project.java}).
+    \item \textbf{Repository:} Interface for database operations (Spring Data JPA).
+    \item \textbf{Controller:} Handles HTTP requests (GET, POST, DELETE).
+\end{enumerate}
+
+\section{Code Implementation}
+\begin{scrumbox}{The REST Controller}
+\begin{lstlisting}
+@RestController
+@RequestMapping("/api/projects")
+@CrossOrigin(origins = "*") // Crucial for React integration
+public class ProjectController {
+    @Autowired
+    private ProjectRepository repository;
+
+    @GetMapping
+    public List<Project> getAll() {
+        return repository.findAll();
+    }
+}
+\end{lstlisting}
+\end{scrumbox}
+
+\section{Running the Backend}
+\begin{enumerate}
+    \item Open the project in your IDE (IntelliJ or VS Code).
+    \item Run \texttt{mvn spring-boot:run} or launch the main class.
+    \item Test the endpoint: \url{http://localhost:8080/api/projects}.
+\end{enumerate}
+
+\end{document}
