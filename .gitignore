@@ -1,0 +1,29 @@
+# Java
+target/
+*.class
+*.jar
+*.war
+*.ear
+*.log
+
+# Node
+node_modules/
+dist/
+dist-ssr
+*.local
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*.swn
+
+# LaTeX Source (User requested no source in Git)
+*.tex
+*.aux
+*.log
+*.out
+*.toc
+*.pdf.lnk
+*.synctex.gz
