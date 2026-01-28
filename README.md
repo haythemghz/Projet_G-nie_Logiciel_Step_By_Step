@@ -48,6 +48,7 @@ docker-compose up --build
 - `frontend/`: React source code and multi-stage Dockerfile.
 - `docs/`: Scrum deliverables (Backlog, Sprint Reviews).
 - `tutos/`: Generated pedagogical PDF guides (Step-by-Step).
+- `scrum_artifacts/`: Complete Scrum documentation (Backlogs, DoD, Templates).
 - `guide_projet.pdf`: Master project roadmap and evaluation criteria.
 
 ## 📖 Pedagogical Roadmap
