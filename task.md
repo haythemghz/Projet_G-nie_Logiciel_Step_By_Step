@@ -19,10 +19,10 @@
 - [x] Write Tutorial: "React + Spring Integration"
 
 ## Phase 3: Sprint 3 - Database & Persistance
-- [ ] Dockerization of Postgre/MySQL
-- [ ] Spring Data JPA Integration
-- [ ] Database Migrations
-- [ ] Write Tutorial: "Database Persistence & Docker"
+- [x] Dockerization of Postgre/MySQL
+- [x] Spring Data JPA Integration
+- [x] Database Migrations (Hibernate Update)
+- [x] Write Tutorial: "Database Persistence & Docker"
 
 ## Phase 4: Sprint 4 - UX/UI Polish & Advanced Features
 - [ ] Premium UI Design (CSS/Tailwind)
