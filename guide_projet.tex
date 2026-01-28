@@ -1,0 +1,94 @@
+\documentclass[12pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{hyperref}
+\usepackage{geometry}
+\usepackage{enumitem}
+\usepackage{booktabs}
+\usepackage{tcolorbox}
+\usepackage{sectsty}
+\usepackage{xcolor}
+\usepackage{amssymb}
+\usepackage{graphicx}
+
+\geometry{a4paper, margin=1in}
+
+\sectionfont{\color{purple!70!black}}
+\subsectionfont{\color{purple!50!black}}
+
+\newtcolorbox{scrumbox}{colback=purple!5!white,colframe=purple!75!black,title=Scrum Deliverable}
+\newtcolorbox{infobox}{colback=blue!5!white,colframe=blue!75!black,title=Module Objective}
+\newtcolorbox{techbox}{colback=green!5!white,colframe=green!75!black,title=Tech Stack}
+
+\title{Software Engineering: Agile Methodology \& Full-Stack Development \\ \large Guided Project (Scrum)}
+\author{Tutor: Haythem Ghazouani}
+\date{\today}
+
+\begin{document}
+
+\maketitle
+
+\section{Introduction}
+This project is designed to teach professional software development through the \textbf{Agile Scrum} methodology. Unlike traditional waterfall development, we will build the application in incremental \textbf{Sprints}.
+
+\begin{infobox}
+Master the end-to-end development of a web application using Spring Boot (Backend), React (Frontend), and Docker, while respecting Scrum rituals and deliverables.
+\end{infobox}
+
+\section{The Scrum Framework}
+Every team will act as a Scrum Team. The following rituals are mandatory:
+\begin{itemize}
+    \item \textbf{Product Backlog:} List of all desired features (User Stories).
+    \item \textbf{Sprint Planning:} Defining which stories to implement in the next 2 weeks.
+    \item \textbf{Sprint Review:} Demonstration of the "Increment" (Working Code).
+    \item \textbf{Definition of Done (DoD):} Code compiled, tested, and pushed.
+\end{itemize}
+
+\section{Technology Stack}
+\begin{techbox}
+\begin{itemize}
+    \item \textbf{Backend:} Spring Boot (Java), Spring Data JPA, Maven.
+    \item \textbf{Frontend:} React.js (Vite), Axios, Vanilla CSS/Tailwind.
+    \item \textbf{Persistence:} H2 (Dev) / PostgreSQL (Prod) via Docker.
+    \item \textbf{Tooling:} Git, Docker Compose, Postman/Insomnia.
+\end{itemize}
+\end{techbox}
+
+\section{7-Week Sprint Roadmap}
+
+\subsection{Sprint 0: Initialization (Week 1)}
+\begin{itemize}[label=$\square$]
+    \item Environment setup (JDK 17+, Node.js v18+, Docker).
+    \item Writing the initial Product Backlog.
+    \item \textit{Tutorial: \texttt{tutos/setup\_se.pdf}}
+\end{itemize}
+
+\subsection{Sprint 1: Core Backend (Weeks 2-3)}
+\begin{itemize}[label=$\square$]
+    \item Spring Boot project initialization.
+    \item Entities, Repositories, and REST Controllers.
+    \item \textit{Tutorial: \texttt{tutos/spring\_boot\_essentials.pdf}}
+\end{itemize}
+
+\subsection{Sprint 2: Core Frontend (Weeks 4-5)}
+\begin{itemize}[label=$\square$]
+    \item React initialization with Vite.
+    \item Integration of Axios for API calls.
+    \item \textit{Tutorial: \texttt{tutos/react\_spring\_integration.pdf}}
+\end{itemize}
+
+\subsection{Sprint 3: Persistence \& Polish (Weeks 6-7)}
+\begin{itemize}[label=$\square$]
+    \item Database containerization with Docker.
+    \item Final testing and UI/UX enhancements.
+    \item \textit{Tutorial: \texttt{tutos/deployment\_docker\_se.pdf}}
+\end{itemize}
+
+\section{Evaluation}
+\begin{enumerate}
+    \item \textbf{Agile Rigor (25\%):} Maintenance of the Backlog and Story status.
+    \item \textbf{Technical Quality (50\%):} Code architecture, Clean Code, and Database design.
+    \item \textbf{Final Increment (25\%):} Working prototype and professional demonstration.
+\end{enumerate}
+
+\end{document}
