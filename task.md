@@ -1,16 +1,16 @@
 # Software Engineering Project: Spring Boot + React (Scrum)
 
 ## Phase 0: Scrum Initialization & Environment Setup
-- [/] Project Structure & Repository Initialization
-- [ ] Define Product Backlog (Master User Stories)
-- [ ] Create 7-Week Scrum Roadmap (Guide Project)
-- [ ] Setup Development Environment (Spring Boot + Vite)
+- [x] Project Structure & Repository Initialization
+- [x] Define Product Backlog (Master User Stories)
+- [x] Create 7-Week Scrum Roadmap (Guide Project)
+- [x] Setup Development Environment (Spring Boot + Vite)
 
 ## Phase 1: Sprint 1 - Core Backend & Architecture
-- [ ] Initialize Spring Boot REST API
-- [ ] Database Modeling (H2/Generic)
-- [ ] Create CRUD Endpoints for a simple use case
-- [ ] Write Tutorial: "Spring Boot Essentials"
+- [x] Initialize Spring Boot REST API
+- [x] Database Modeling (H2/Generic)
+- [x] Create CRUD Endpoints for a simple use case
+- [x] Write Tutorial: "Spring Boot Essentials"
 
 ## Phase 2: Sprint 2 - Frontend Foundation
 - [ ] Initialize React + Vite Project

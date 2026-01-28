@@ -1,0 +1,87 @@
+\documentclass[12pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{hyperref}
+\usepackage{listings}
+\usepackage{xcolor}
+\usepackage{geometry}
+\usepackage{graphicx}
+\usepackage{tcolorbox}
+
+\geometry{a4paper, margin=1in}
+
+\definecolor{codegreen}{rgb}{0,0.6,0}
+\definecolor{codegray}{rgb}{0.5,0.5,0.5}
+\definecolor{codepurple}{rgb}{0.58,0,0.82}
+\definecolor{backcolour}{rgb}{0.95,0.95,0.92}
+
+\lstset{
+    backgroundcolor=\color{backcolour},   
+    commentstyle=\color{codegreen},
+    keywordstyle=\color{magenta},
+    numberstyle=\tiny\color{codegray},
+    stringstyle=\color{codepurple},
+    basicstyle=\ttfamily\small,
+    breakatwhitespace=false,         
+    breaklines=true,                 
+    captionpos=b,                    
+    keepspaces=true,                 
+    numbers=left,                    
+    numbersep=5pt,                  
+    showspaces=false,                
+    showstringspaces=false,
+    showtabs=false,                  
+    tabsize=2,
+    language=JavaScript
+}
+
+\newtcolorbox{scrumbox}[1]{colback=purple!5!white,colframe=purple!75!black,title=Sprint 2 Task: #1}
+\newtcolorbox{infobox}{colback=blue!5!white,colframe=blue!75!black,title=Architecture Tip}
+
+\title{Step 2: Connecting React with Spring Boot \\ \large Software Engineering Project (Sprint 2)}
+\author{Tutor: Haythem Ghazouani}
+\date{}
+
+\begin{document}
+
+\maketitle
+
+\section{Introduction}
+In this sprint, we bridge the gap between the user interface and the server. We will use \textbf{Axios} to consume the REST endpoints we created in the previous step.
+
+\section{Frontend Setup}
+Our React application is powered by \textbf{Vite}. Ensure you have installed the necessary dependencies:
+\begin{lstlisting}[language=bash]
+npm install axios lucide-react
+\end{lstlisting}
+
+\section{State Management \& API Calls}
+We use the \texttt{useState} and \texttt{useEffect} hooks to manage the project data.
+
+\begin{scrumbox}{Fetching Data}
+\begin{lstlisting}
+const fetchProjects = async () => {
+    try {
+        const response = await axios.get('http://localhost:8080/api/projects');
+        setProjects(response.data);
+    } catch (error) {
+        console.error("API Call failed", error);
+    }
+};
+\end{lstlisting}
+\end{scrumbox}
+
+\section{Handling Component State}
+The dashboard updates in real-time. When a new project is added via the form, we trigger a re-fetch or update the local state to reflect the change immediately.
+
+\begin{infobox}
+\textbf{CORS Warning:} If the backend doesn't have \texttt{@CrossOrigin}, the browser will block the request. Our Spring Boot controller is already configured to allow all origins for this prototype.
+\end{infobox}
+
+\section{Exercise}
+\begin{enumerate}
+    \item Add a loading spinner while the projects are being fetched.
+    \item Implement a "Status" toggle button that updates the project status from "To Do" to "Done" via a PUT request (you will need to add the backend endpoint first!).
+\end{enumerate}
+
+\end{document}
