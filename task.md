@@ -25,12 +25,12 @@
 - [x] Write Tutorial: "Database Persistence & Docker"
 
 ## Phase 4: Sprint 4 - UX/UI Polish & Advanced Features
-- [ ] Premium UI Design (CSS/Tailwind)
-- [ ] Form Validation & Error Handling
-- [ ] Authentication / Security (Optional)
-- [ ] Write Tutorial: "Styling & UX"
+- [x] Premium UI Design (CSS/Tailwind)
+- [x] Form Validation & Error Handling
+- [x] Authentication / Security (Optional)
+- [x] Write Tutorial: "Styling & UX"
 
 ## Phase 5: Sprint 5 - Final Delivery & Livrables
-- [ ] Final Scrum Livrable: Sprint Review & Demo
-- [ ] Final PDF Roadmap & Global Guide
-- [ ] Repository Cleanup & Sync
+- [x] Final Scrum Livrable: Sprint Review & Demo
+- [x] Final PDF Roadmap & Global Guide
+- [x] Repository Cleanup & Sync
