@@ -19,11 +19,15 @@ dist-ssr
 *.swo
 *.swn
 
-# LaTeX Source (User requested no source in Git)
-*.tex
-*.aux
-*.log
-*.out
-*.toc
-*.pdf.lnk
-*.synctex.gz
+# LaTeX Artifacts (Recursive)
+**/*.tex
+**/*.aux
+**/*.log
+**/*.out
+**/*.toc
+**/*.synctex.gz
+**/*.fls
+**/*.fdb_latexmk
+**/*.nav
+**/*.snm
+**/*.vrb
